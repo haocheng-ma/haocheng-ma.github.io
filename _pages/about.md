@@ -21,13 +21,12 @@ social: true # includes social icons at the bottom of the page
 
 Hi there ✨ Thanks for visiting my page!
 
-I’ve been a Security Researcher at Huawei since March 2023.
+I’m a researcher at Huawei.
 
-I earned my Ph.D in Hardware Security from Tianjin University, under the supervision of Prof. Yiqiang Zhao and Prof. Yier Jin. Prior to that, I received my B.S. in Microelectronics, also from Tianjin University.
+My current interests lie in AI agent systems, particularly agent harnesses and infrastructure.
 
-My research focuses on Hardware Security and Confidential Computing, with particular interests and expertise in:
+I lead [VeriPower](https://veripower.org/), an open-source project exploring autonomous chip design and verification with coding agents.
 
-- Computer-aided Design (CAD) for Hardware Security Verification
-- Hardware-enabled Side-channel Attacks and Defenses
-- Hardware-based Trusted Execution Environment (TEE)
-- Hardware Root of Trust (RoT), Measured boot and Attestation
+My background is in hardware security and confidential computing.
+
+I received my Ph.D. from Tianjin University, where I was advised by Prof. Yiqiang Zhao and Prof. Yier Jin.

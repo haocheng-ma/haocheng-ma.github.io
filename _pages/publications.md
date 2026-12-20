@@ -21,7 +21,9 @@ nav_order: 2
 
 <h2 class="pub-section thesis">PhD Thesis</h2>
 {% bibliography --query @phdthesis --group_by none %}
-<h2 class="pub-section thesis">Peer-reviewed Publications</h2>
-{% bibliography %}
+<h2 class="pub-section">Preprints</h2>
+{% bibliography --query @misc[eprint] --group_by none %}
+<h2 class="pub-section">Peer-reviewed Publications</h2>
+{% bibliography --query @article,@inproceedings %}
 
 </div>
